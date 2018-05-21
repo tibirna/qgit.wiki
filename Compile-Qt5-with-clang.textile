@@ -1,6 +1,6 @@
 h2. Original anouncement
 
-Today I ported the QGit code base to Qt5. Here are the few [[issues|Compile QGit with Qt5 and clang]] that needed solving.
+2013-03-23. Today I ported the QGit code base to Qt5. Here are the few [[issues|Compile QGit with Qt5 and clang]] that needed solving.
 
 This required 4 hours of work (including the time to compile the latest Qt5 git clone).
 
