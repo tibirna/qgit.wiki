@@ -1,5 +1,18 @@
 Released on 2012-09-20.
 
+h2. Original anouncement
+
+The version 2.5 of qgit is now available.
+
+You can fetch it from "our main repository":http://repo.or.cz/w/qgit4/redivivus.git ("direct link":http://repo.or.cz/w/qgit4/redivivus.git/snapshot/08866c9ed5123e75a544584f5dedd1541b9d5804.tar.gz) or from the "local copy":http://libre.tibirna.org/attachments/download/9/qgit-2.5.tar.gz (md5 checksum 0e70fc4468b060ab042933497f6a6f3c).
+
+This is another quick-fix release:
+- Chris OBryan fixed the sorting of the tree-view with non-latin locales;
+- Tim Blechmann contributed a better support for dark GUI color schemes;
+- the annoying bug of off-sync line numbers in the annotation file view is now gone.
+
+As usual, for a full development history, see http://repo.or.cz/w/qgit4/redivivus.git.
+
 h2. Changelog
 
 
