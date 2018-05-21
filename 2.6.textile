@@ -1,3 +1,17 @@
+h2. Original anouncement
+
+Thanks to friendly pressure from Luigi Toscano (hi, Luigi!), I finally decided to move my sorry self a bit and release the 2.6 version of qgit.
+
+I decided to make compilation with Qt5 the default, since it is now OK and since all pending issues (e.g. strange lack of refresh on first load) seem to be fixed thanks to improvements in the latest Qt5 libraries.
+
+Many thanks to contributors Gregor Mi, Daniel Levin, and Luigi Toscano.
+
+The latest version is now available from the "official git repository":http://repo.or.cz/w/qgit4/redivivus.git (master branch). (NOTE: those who followed the old _"compile_with_qt5"_ branch, please use _"master"_ now).
+
+Get the latest version from "the repository":http://repo.or.cz/qgit4/redivivus.git/snapshot/2d0c3b0a9138e8e14d7f2c147fa7267ff5e23282.tar.gz or from this "local copy":http://libre.tibirna.org/attachments/download/14/qgit-2.6.tar.gz (MD5 check: a2778d09b19f2036259607c8db125b3a).
+
+Happy gittin', everyone.
+
 Released on 2016-03-19
 
 h2. Changelog
