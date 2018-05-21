@@ -1,6 +1,3 @@
-h1. Compile QGit with Qt5 and clang
-
-
 h2. Things that were well documented
 
 * Configure Qt5 kit in QtCreator
