@@ -1,3 +1,12 @@
+h2. Original anouncement
+
+Today I ported the QGit code base to Qt5. Here are the few [[Compile_QGit_with_Qt5_and_clang|issues]] that needed solving.
+
+This required 4 hours of work (including the time to compile the latest Qt5 git clone).
+
+The work of the Qt5 team is absolutely marvelous when it comes to backward compatibility. I am especially grateful for the "excellent documentation":http://qt-project.org/doc/qt-5.0/qtdoc/sourcebreaks.html. Granted, the QGit codebase is rather small, but anyways, the porting effort was minimal (and definitely easy). This is also a  tribute to the good coding practices used by M. Costalba and our past and current collaborators.
+
+The ported code is available from the "official git repository":http://repo.or.cz/w/qgit4/redivivus.git, in the "branch compile_with_qt5":http://repo.or.cz/w/qgit4/redivivus.git/shortlog/refs/heads/compile_with_qt5.
 h2. Get Qt5
 
 <pre><code class="shell">
