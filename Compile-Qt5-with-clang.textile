@@ -1,0 +1,21 @@
+h1. Compile Qt5 with clang
+
+h2. Get Qt5
+
+<pre><code class="shell">
+git clone git://gitorious.org/qt/qt5.git
+cd qt5
+./init-repository
+git pull
+</code></pre>
+
+h2. Compile with CLang
+
+<pre><code class="shell">
+./configure -prefix /opt/qt5 -platform linux-clang
+make -j4
+</code></pre>
+
+h2. Notes
+
+I use clang-3.2 (2013-03-23). Compilation seems quite faster than g++. Code seems better optimised too (about 70% faster, based on unrelated heavily numeric code performance tests).
