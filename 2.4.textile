@@ -1,5 +1,22 @@
 This "emergency" release, done on 2011-11-30, was meant to fix a few showstoppers.
 
+h2. Original anouncement
+
+
+On 2011-11-30, I announced the availability of QGit-2.4.
+
+Download is "here":/attachments/download/8/qgit-2.4.tar.gz (md5 checksum 86143bf5aff57c9c039433b1bcff4e6e).
+
+This quick-fix version fixes a few urgent issues:
+
+* a parsing bug that broke shortlogs for dates before 2001-08;
+* incompatibility with the latest git version (repo-config command was still used internally, although deprecated since git-1.5.4)
+
+I also cleanup up a bit the graphic display in the main log list.
+
+
+Also, the development history is available at http://repo.or.cz/w/qgit4/redivivus.git.
+
 h2. Changelog
 
 Cristian Tibirna (9):
