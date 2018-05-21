@@ -1,4 +1,4 @@
-Right now the main idea of [[QGit]] is showing the commit log. I.e., it fulfills but a small segment of the daily work in a GIT repository.
+Right now the main idea of [[QGit|Home]] is showing the commit log. I.e., it fulfills but a small segment of the daily work in a GIT repository.
 
 ## Specialized displays
 
