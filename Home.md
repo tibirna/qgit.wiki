@@ -4,6 +4,9 @@ QGit is a git repository viewer created by Marco Costalba using the Qt library. 
 
 ## Versions
 
+* [[2.10]], on 2022-01-10
+* [[2.9]], in 2019-10-02
+* [[2.8]], in 2018-05-21
 * [[2.7]], on 2017-02-25
 * [[2.6]], on 2016-03-19
 * [[2.5]], on 2012-09-20
